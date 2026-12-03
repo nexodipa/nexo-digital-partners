@@ -1,8 +1,12 @@
 # Nexo Digital Partners
 
-Webs profesionales, herramientas operativas y automatizacion para profesionales y pequenos negocios. Definimos el problema, acordamos el alcance y construimos una primera entrega que se pueda probar.
+**Webs y herramientas digitales para resolver un paso concreto del trabajo.** Nexo ayuda a profesionales y pequeños negocios a presentar una oferta, ordenar un catálogo o diseñar cómo atender consultas repetidas. Primero se acuerda el alcance; después se construye una versión que se pueda probar.
 
-[Ver el sitio](https://nexodipa.github.io/nexo-digital-partners/) · [Solicitar una propuesta](https://nexodipa.github.io/nexo-digital-partners/#contacto) · [Recursos en Gumroad](https://nexodigitalpartners.gumroad.com/)
+[**Probar el piloto para gimnasios →**](https://nexodipa.github.io/nexo-digital-partners/pilotos/gimnasios/) · [**Probar Nexo Catalog →**](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/) · [Nexo Brief](https://nexodipa.github.io/nexo-digital-partners/products/brief-kit/) · [Solicitar una propuesta](https://nexodipa.github.io/nexo-digital-partners/#contacto) · [Recursos en Gumroad](https://nexodigitalpartners.gumroad.com/)
+
+**Por dónde empezar:** si trabajas con inventarios, prueba Catalog con un CSV de ejemplo para detectar SKU duplicados y valores que no cumplen las reglas. Si gestionas un gimnasio, abre el piloto para ver cómo se recoge una solicitud de clase de prueba y cuándo se deriva a una persona. El piloto usa datos ficticios: no envía mensajes ni reserva clases reales.
+
+*English: Browse-first demos for small businesses: validate a product CSV, outline a project, or simulate a gym enquiry before integrating any real system.*
 
 ![Captura real del sitio de Nexo Digital Partners](social/marketplaces/nexo-web-workana.png)
 
@@ -23,7 +27,7 @@ Proyecto propio. La captura muestra la web; el monograma de su cabecera es una i
 
 **Decisiones tecnicas.**
 
-- Sitio estatico, sin backend de captacion ni compilacion: menos piezas que mantener y nada que se caiga.
+- Sitio estatico, sin backend de captacion ni compilacion: menos piezas que desplegar y mantener.
 - Las dos herramientas procesan los datos en el navegador; el contenido no viaja a Nexo.
 - Cada publicacion pasa controles de traducciones, textos de oferta y paquete descargable; si uno falla, esa revision no se despliega.
 - Los textos de los doce idiomas se auditan: una cadena sin traducir detiene el despliegue.
