@@ -47,8 +47,15 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: .
+
+      # Artifact listing can lag just after the upload is finalized.
+      - name: Allow Pages artifact indexing
+        run: sleep 15
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
