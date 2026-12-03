@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaptación transcultural de instrumentos psicológicos · Nexo Digital Partners</title>
+<link rel="alternate" hreflang="en" href="index.en.html">
+<link rel="alternate" hreflang="es" href="index.html">
+<meta name="description" content="Adaptación transcultural de cuestionarios y escalas psicológicas con método documentado: traducciones independientes, retrotraducción, comité de expertos y prueba piloto.">
+<style>
+  :root {
+    --ink: #0e0c0c;
+    --ink-2: #1a1616;
+    --bone: #f4efe9;
+    --paper: #fbf9f6;
+    --crimson: #8c1c1c;
+    --crimson-2: #b42a2a;
+    --muted: #6a615b;
+    --line: #d9d1c8;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.65; font-size: 17px; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(1080px, 100% - 48px); margin-inline: auto; }
+
+  /* Cabecera */
+  .top { background: var(--ink); color: var(--bone); }
+  .bar { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; border-bottom: 1px solid #2c2626; }
+  .brand { font-family: var(--serif); letter-spacing: .14em; text-transform: uppercase; font-size: 13px; }
+  .brand b { color: var(--crimson-2); font-weight: 400; }
+  .nav { display: flex; align-items: center; gap: 22px; }
+  .nav .lang { font-size: 13px; letter-spacing: .06em; text-decoration: none; color: #cfc7bf; }
+  .nav .lang:hover { color: #fff; }
+  .bar a.cta-sm { font-size: 13px; letter-spacing: .06em; text-decoration: none; border: 1px solid #4a4141; padding: 8px 16px; border-radius: 2px; }
+  .bar a.cta-sm:hover { border-color: var(--bone); }
+
+  .hero { padding: 88px 0 96px; }
+  .eyebrow { font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--crimson-2); margin: 0 0 28px; }
+  h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(38px, 6.2vw, 72px); line-height: 1.06; letter-spacing: -.01em; margin: 0 0 32px; max-width: 17ch; }
+  .lead { font-size: clamp(18px, 2vw, 21px); color: #cfc7bf; max-width: 58ch; margin: 0 0 44px; }
+  .btn { display: inline-block; background: var(--crimson); color: #fff; text-decoration: none; padding: 15px 30px; font-size: 15px; letter-spacing: .04em; border-radius: 2px; transition: background .2s; }
+  .btn:hover { background: var(--crimson-2); }
+  .btn:focus-visible, .bar a:focus-visible { outline: 2px solid var(--bone); outline-offset: 3px; }
+
+  /* Secciones */
+  section { padding: 84px 0; border-bottom: 1px solid var(--line); }
+  .grid { display: grid; grid-template-columns: 260px 1fr; gap: 56px; }
+  h2 { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.2; margin: 0; }
+  .kicker { display: block; font-family: var(--sans); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--crimson); margin-bottom: 14px; }
+  .body p { margin: 0 0 1.2em; max-width: 66ch; }
+  .body p:last-child { margin-bottom: 0; }
+
+  /* Etapas */
+  ol.stages { list-style: none; counter-reset: s; margin: 0; padding: 0; }
+  ol.stages li { counter-increment: s; display: grid; grid-template-columns: 64px 1fr; gap: 8px 20px; padding: 26px 0; border-top: 1px solid var(--line); }
+  ol.stages li:last-child { border-bottom: 1px solid var(--line); }
+  ol.stages li::before { content: counter(s, decimal-leading-zero); font-family: var(--serif); font-size: 30px; line-height: 1; color: var(--crimson); }
+  ol.stages h3 { margin: 0 0 6px; font-size: 18px; font-weight: 600; }
+  ol.stages p { margin: 0; color: #3a3430; max-width: 60ch; }
+
+  /* Entregables */
+  ul.plain { list-style: none; margin: 0; padding: 0; }
+  ul.plain li { padding: 18px 0 18px 26px; border-top: 1px solid var(--line); position: relative; max-width: 66ch; }
+  ul.plain li:last-child { border-bottom: 1px solid var(--line); }
+  ul.plain li::before { content: ""; position: absolute; left: 0; top: 30px; width: 10px; height: 2px; background: var(--crimson); }
+  ul.plain strong { font-weight: 600; }
+
+  /* Límites */
+  .limits { background: var(--ink); color: var(--bone); border-bottom: none; }
+  .limits h2 { color: var(--bone); }
+  .limits .kicker { color: var(--crimson-2); }
+  .limits ul.plain li { border-color: #2f2929; color: #d8d0c8; }
+  .limits ul.plain li::before { background: var(--crimson-2); }
+  .limits ul.plain strong { color: var(--bone); }
+
+  /* Cierre */
+  .close { text-align: left; }
+  .close h2 { font-size: clamp(28px, 4vw, 40px); max-width: 20ch; margin-bottom: 24px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 40px 0 48px; }
+  .steps div { border-top: 2px solid var(--ink); padding-top: 14px; }
+  .steps b { display: block; font-family: var(--serif); font-weight: 400; font-size: 20px; margin-bottom: 6px; }
+  .steps p { margin: 0; color: #3a3430; font-size: 15.5px; }
+
+  footer { padding: 48px 0 64px; background: var(--bone); font-size: 13.5px; color: var(--muted); }
+  footer h4 { margin: 0 0 12px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink); }
+  footer ol { margin: 0; padding-left: 1.2em; max-width: 80ch; }
+  footer li { margin-bottom: 8px; }
+  footer .fine { margin-top: 28px; }
+
+  @media (max-width: 820px) {
+    body { font-size: 16.5px; }
+    .grid { grid-template-columns: 1fr; gap: 22px; }
+    .hero { padding: 56px 0 64px; }
+    section { padding: 56px 0; }
+    .steps { grid-template-columns: 1fr; gap: 22px; }
+    ol.stages li { grid-template-columns: 48px 1fr; }
+    h1 { max-width: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+</style>
+</head>
+<body>
+
+<!-- Para cambiar el contacto, edite solo el atributo href de los dos enlaces con la clase "contact". -->
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand">Nexo <b>·</b> Digital Partners</div>
+      <nav class="nav"><a class="lang" href="index.en.html" hreflang="en" lang="en">English</a><a class="cta-sm contact" href="https://wa.me/593987707647?text=Hola%2C%20quiero%20consultar%20sobre%20la%20adaptaci%C3%B3n%20transcultural%20de%20un%20instrumento.">Consultar</a></nav>
+    </div>
+    <div class="hero">
+      <p class="eyebrow">Adaptación transcultural · Instrumentos psicológicos</p>
+      <h1>Un instrumento no se traduce: se adapta.</h1>
+      <p class="lead">Cuando un cuestionario o una escala cambia de idioma o de país, sus ítems pueden cambiar de significado. Adaptarlo con un método documentado es lo que permite defender después sus resultados.</p>
+      <a class="btn contact" href="https://wa.me/593987707647?text=Hola%2C%20quiero%20consultar%20sobre%20la%20adaptaci%C3%B3n%20transcultural%20de%20un%20instrumento.">Consultar un instrumento</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="por-que">
+    <div class="wrap grid">
+      <h2><span class="kicker">El problema</span>La traducción literal no basta</h2>
+      <div class="body">
+        <p>Un ítem se apoya en modismos, referentes cotidianos, registro y nivel de lectura. Una versión redactada para un país puede resultar ambigua o extraña en otro, incluso cuando el idioma es el mismo.</p>
+        <p>Si esas diferencias no se trabajan, los puntajes dejan de ser comparables con los de la versión original y cualquier conclusión que dependa de ellos queda débil. Por eso la adaptación se plantea como un proceso con etapas, responsables y registro, no como una tarea de traducción.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodo">
+    <div class="wrap grid">
+      <h2><span class="kicker">El método</span>Cinco etapas, todas documentadas</h2>
+      <div class="body">
+        <p>Yo coordino el proceso, que sigue la secuencia que la literatura de referencia propone para adaptar medidas de autoinforme y se documenta con el criterio de las directrices de la Comisión Internacional de Tests (ITC). Según el instrumento y los idiomas, reúno al equipo de traductores y al comité de expertos.</p>
+        <ol class="stages">
+          <li><div><h3>Traducciones independientes</h3><p>Al menos dos traductores trabajan por separado. Cada uno entrega su versión con un informe de las dudas y decisiones que tomó.</p></div></li>
+          <li><div><h3>Síntesis</h3><p>Las versiones se concilian en una sola. Cada discrepancia y su resolución quedan registradas.</p></div></li>
+          <li><div><h3>Retrotraducción</h3><p>Traductores que no conocen el original devuelven la versión sintetizada al idioma de origen. Las diferencias con el original señalan ambigüedades que la lectura directa no muestra.</p></div></li>
+          <li><div><h3>Comité de expertos</h3><p>Un comité revisa todas las versiones y decide la redacción final, verificando cuatro tipos de equivalencia: semántica, idiomática, de experiencia y conceptual.</p></div></li>
+          <li><div><h3>Prueba piloto</h3><p>La versión se aplica a una muestra pequeña de la población destino, con entrevistas para comprobar cómo se interpreta cada ítem.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="entregables">
+    <div class="wrap grid">
+      <h2><span class="kicker">Qué se entrega</span>Un resultado que se puede auditar</h2>
+      <div class="body">
+        <ul class="plain">
+          <li><strong>Versión final adaptada</strong> del instrumento, lista para su aplicación piloto o su estudio de validación.</li>
+          <li><strong>Matriz de decisiones ítem por ítem:</strong> original, traducciones, síntesis, retrotraducción, versión final y justificación de cada cambio.</li>
+          <li><strong>Informe metodológico</strong> que describe el proceso y a quienes participaron, redactado con el orden y las categorías de las directrices ITC.</li>
+          <li><strong>Guía de aplicación y puntuación</strong> adaptada, cuando el instrumento original la incluye.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="limites" class="limits">
+    <div class="wrap grid">
+      <h2><span class="kicker">Alcance y límites</span>Lo que este servicio no hace</h2>
+      <div class="body">
+        <ul class="plain">
+          <li><strong>No adapta instrumentos protegidos sin autorización.</strong> Solo se trabaja con instrumentos de dominio público, de licencia abierta o con permiso escrito del titular de los derechos. Esa autorización la aporta o la gestiona quien contrata.</li>
+          <li><strong>Adaptar no es validar.</strong> La confiabilidad, la estructura factorial y los baremos locales requieren una muestra suficiente y un estudio aparte, que puede planearse como segunda fase.</li>
+          <li><strong>No emite diagnósticos</strong> ni interpretaciones clínicas de personas.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="comenzar" class="close">
+    <div class="wrap">
+      <h2>Cómo comenzar</h2>
+      <div class="steps">
+        <div><b>1. Describa el instrumento</b><p>Indique su propósito, la población a la que se aplicará y los idiomas de origen y de destino.</p></div>
+        <div><b>2. Revisión de viabilidad</b><p>Comprobamos los derechos de uso, la extensión del instrumento y el alcance posible.</p></div>
+        <div><b>3. Propuesta</b><p>Recibirá un alcance por escrito, con etapas, entregables y plazos ajustados a su caso.</p></div>
+      </div>
+      <a class="btn contact" href="https://wa.me/593987707647?text=Hola%2C%20quiero%20consultar%20sobre%20la%20adaptaci%C3%B3n%20transcultural%20de%20un%20instrumento.">Consultar un instrumento</a>
+      <p>El botón abre WhatsApp. Para la primera consulta, describa solo el uso previsto y los idiomas: no envíe datos de participantes, historias clínicas ni ítems protegidos.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h4>Referencias del método</h4>
+    <ol>
+      <li>Guillemin, F., Bombardier, C. y Beaton, D. (1993). Cross-cultural adaptation of health-related quality of life measures: literature review and proposed guidelines. <i>Journal of Clinical Epidemiology, 46</i>(12), 1417–1432.</li>
+      <li>Beaton, D. E., Bombardier, C., Guillemin, F. y Ferraz, M. B. (2000). Guidelines for the process of cross-cultural adaptation of self-report measures. <i>Spine, 25</i>(24), 3186–3191.</li>
+      <li>International Test Commission (2017). The ITC Guidelines for Translating and Adapting Tests (segunda edición). <i>International Journal of Testing</i>, 101–134. doi:10.1080/15305058.2017.1398166</li>
+    </ol>
+    <p class="fine">Nexo Digital Partners · Estudio digital · Quito, Ecuador</p>
+  </div>
+</footer>
+
+</body>
+</html>
