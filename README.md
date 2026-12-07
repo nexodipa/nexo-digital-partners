@@ -53,6 +53,7 @@ Nexo Catalog usa Papa Parse, no IA ni OCR, y no esta integrado con un ERP. Nexo 
 - Formularios, catalogos, dashboards y microaplicaciones para un flujo concreto.
 - Arquitectura de contenido y experiencias multilingues, con idiomas y revision acordados.
 - Kits manuales de trabajo con IA; integraciones y ejecucion automatica se cotizan aparte.
+- [Higiene digital para sitios web](servicios/higiene-digital/): revisión preventiva de configuración, accesos y respaldos de un sitio autorizado. No es una prueba de penetración ni una auditoría certificada. [English](servicios/higiene-digital/index.en.html).
 
 Las opciones de servicio, ejemplos y contacto estan en el [sitio comercial](https://nexodipa.github.io/nexo-digital-partners/#planes). Dominio, alojamiento, servicios externos y mantenimiento se acuerdan por separado. [Entregables, exclusiones y criterios de aceptacion](launch/service-offers.md).
 
