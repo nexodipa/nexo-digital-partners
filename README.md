@@ -47,7 +47,7 @@ Nexo Catalog usa Papa Parse, no IA ni OCR, y no esta integrado con un ERP. Nexo 
 
 ## Servicios con alcance definido
 
-[Contratar la landing en Fiverr](https://www.fiverr.com/josuep744/build-a-responsive-landing-page-for-your-professional-service): 7 dias, hasta cinco secciones, un idioma y dos revisiones. El alcance completo y las exclusiones estan en la ficha publicada; no incluye todos los servicios de Nexo.
+[Solicitar una propuesta directa a Nexo](https://nexodipa.github.io/nexo-digital-partners/#contacto). Indica qué ofreces y qué quieres que haga la persona al llegar a la página. Antes de empezar acordamos secciones, idioma, revisiones y plazo por escrito.
 
 - Landing pages y webs profesionales para presentar una oferta y recibir consultas.
 - Formularios, catalogos, dashboards y microaplicaciones para un flujo concreto.
