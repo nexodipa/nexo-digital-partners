@@ -1,5 +1,9 @@
 # Nexo Digital Partners
 
+**Featured working demo — [Nexo Catalog Check](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/)** | CSV data quality for procurement and catalog operations. Choose **EN → Fictional sample → Review catalog**. Eight fictional records yield three valid rows and five flagged rows (including duplicate SKUs, missing price, invalid stock and formula-like text). No registration; validation is performed in your browser and the original file is unchanged. This is a reproducible portfolio example, not a client result or ERP integration.
+
+[One-minute walkthrough, source and validation evidence →](products/catalog-check/README.md) · [Discuss your workflow](https://nexodipa.github.io/nexo-digital-partners/#contacto)
+
 **Webs y herramientas digitales para resolver un paso concreto del trabajo.** Nexo ayuda a profesionales y pequeños negocios a presentar una oferta, ordenar un catálogo o diseñar cómo atender consultas repetidas. Primero se acuerda el alcance; después se construye una versión que se pueda probar.
 
 [**Probar el piloto para gimnasios →**](https://nexodipa.github.io/nexo-digital-partners/pilotos/gimnasios/) · [**Probar Nexo Catalog →**](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/) · [Nexo Brief](https://nexodipa.github.io/nexo-digital-partners/products/brief-kit/) · [Solicitar una propuesta](https://nexodipa.github.io/nexo-digital-partners/#contacto) · [Recursos en Gumroad](https://nexodigitalpartners.gumroad.com/)
