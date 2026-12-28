@@ -1,4 +1,29 @@
-# Nexo Catalog 1.0
+# Nexo Catalog Check | CSV data quality demo
+
+**Catch data errors before your next catalog import.** A browser-based CSV validator for procurement, catalog operations, inventory data preparation and spreadsheet QA. No account or API key required.
+
+[**Try the live demo →**](https://nexodipa.github.io/nexo-digital-partners/products/catalog-check/) · [Source code](catalog-model.js) · [Validation tests](../../scripts/test-catalog.cjs) · [Discuss a workflow with Nexo](https://nexodipa.github.io/nexo-digital-partners/#contacto)
+
+## Try it in under one minute
+
+1. Open the demo and choose **EN** in the language selector.
+2. Click **Fictional sample**, leave the suggested column mapping and decimal point in place, then click **Review catalog**.
+3. Inspect the results: **8 records · 3 valid · 5 need review · 2 normalized**.
+4. Choose **Needs review** to isolate the five flagged records, or open the details icon to compare original and normalized values. Export the valid CSV or the full CSV report if useful.
+
+| Example issue | What the validator does |
+| --- | --- |
+| Duplicate SKU `A001` (records 1 and 4) | Flags both occurrences without guessing which to keep |
+| Missing price, negative stock | Flags rows with invalid numerical values |
+| Formula-like text | Flags the row and applies protective escaping in the review report |
+
+Only `A002`, `A004` and `A006` pass the sample checks. The original file is unchanged. Every row uses fictional data; these results are not client outcomes or evidence of time saved.
+
+All catalog processing takes place in the browser; the hosted page makes ordinary asset requests to its host. This is rule-based validation, not AI, OCR, an ERP or an inventory system. No sensitive or personal data; review all exports before import. The EN interface translates labels and validation messages, not the source CSV contents or export headers.
+
+**Evidence:** The live English sample, five-row filter and duplicate record detail were checked in Chromium on 2026-12-28. For broader historical checks, see the [browser verification record](../../launch/catalog-verification-2026-09-13.md). Run the deterministic engine tests from the repository root: `node scripts/test-catalog.cjs`.
+
+## Español · Nexo Catalog 1.0
 
 Demostracion funcional de revision de catalogos CSV. Proyecto propio de Nexo Digital Partners; no es un sistema de inventario ni una integracion con un ERP.
 
