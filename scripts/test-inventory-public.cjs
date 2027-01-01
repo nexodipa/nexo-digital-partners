@@ -1,0 +1,11 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),product=path.join(root,'products/inventory-quotations'),demo=path.join(product,'demo');
+assert.deepEqual(fs.readdirSync(demo).sort(),['app.js','csv.js','index.html','model.js','quote-check.js','style.css']);
+const html=fs.readFileSync(path.join(demo,'index.html'),'utf8'),app=fs.readFileSync(path.join(demo,'app.js'),'utf8');
+assert.ok(!/<input[^>]+type=["']file/i.test(html),'No arbitrary file input');
+assert.ok(!/fetch\(|XMLHttpRequest|sendBeacon|WebSocket|\.files\b/.test(app),'No external requests or file access');
+assert.ok(html.includes("connect-src 'none'"));
+assert.ok(app.includes('CSV.inventory(')&&app.includes('nexo-public-inventory-demo-v1'));
+assert.ok(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('href="products/inventory-quotations/"'));
+assert.ok(fs.readFileSync(path.join(product,'index.html'),'utf8').includes('href="demo/"'));
+console.log('PASS: public allowlist, local sample, no file input or network, landing links');

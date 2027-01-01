@@ -30,6 +30,7 @@ jobs:
           node scripts/test-offer-copy.cjs
           node scripts/test-portfolio.cjs
           node scripts/test-demos.cjs
+          node scripts/test-inventory-public.cjs
 
       - name: Check product logic and downloadable package
         run: |

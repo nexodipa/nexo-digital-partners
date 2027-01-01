@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Nexo Inventory &amp; Quotes</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="csv.js"></script>
+  <script defer src="quote-check.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="#home"><span class="mark" aria-hidden="true">N</span><span>NEXO <small>DIGITAL PARTNERS</small></span></a>
+      <nav aria-label="Secciones / Sections">
+        <a href="#quote-panel" data-es="Cotización" data-en="Quote"></a>
+        <a href="#catalog" data-es="Catálogo" data-en="Catalog"></a>
+        <a href="#operations" data-es="Movimientos" data-en="Movements"></a>
+      </nav>
+      <label class="language">ES / EN <select id="lang"><option value="es">Español</option><option value="en">English</option></select></label>
+    </div>
+  </header>
+  <main id="home">
+    <div class="intro">
+      <div>
+        <p class="eyebrow" data-es="NEXO / OPERACIONES" data-en="NEXO / OPERATIONS"></p>
+        <h1>Inventory &amp; Quotes</h1>
+        <p class="lead" data-es="Inventario y cotizaciones en un solo espacio de trabajo." data-en="Inventory and quotes in one workspace."></p>
+      </div>
+      <button id="demo-request" class="secondary" data-es="Solicitar demostración" data-en="Request a demo"></button>
+    </div>
+    <p class="notice" data-es="Evaluación local con datos ficticios. No usar datos sensibles ni en producción." data-en="Local evaluation with fictional data. Not for sensitive data or production."></p>
+    <div class="metrics" aria-label="Resumen / Overview">
+      <div><span data-es="Productos" data-en="Products"></span><strong id="metric-products">-</strong></div>
+      <div><span data-es="Stock bajo" data-en="Low stock"></span><strong id="metric-low">-</strong></div>
+      <div><span data-es="Moneda del catálogo" data-en="Catalog currency"></span><strong>USD</strong></div>
+    </div>
+    <section id="quote-panel" class="quote-panel">
+      <div class="section-heading"><div><p class="eyebrow" data-es="01 / COTIZACIÓN" data-en="01 / QUOTE"></p><h2 data-es="Preparar cotización" data-en="Prepare a quote"></h2></div><span class="badge" data-es="Provisional" data-en="Provisional"></span></div>
+      <form id="quote">
+        <label>SKU <input name="sku" required></label>
+        <label data-label="qty"></label><label data-label="tax"></label>
+        <label><span data-es="Moneda (solo USD)" data-en="Currency (USD only)"></span><input name="currency" value="USD" readonly></label>
+        <button data-es="Añadir línea" data-en="Add line"></button>
+      </form>
+      <ul id="lines" aria-label="Líneas de cotización / Quote lines"></ul>
+      <p id="total" aria-live="polite"></p>
+      <p id="availability" class="warning" role="status"></p>
+      <button id="print" data-es="Imprimir / PDF" data-en="Print / PDF"></button>
+    </section>
+    <section id="catalog">
+      <p class="eyebrow" data-es="02 / CATÁLOGO" data-en="02 / CATALOG"></p><h2 data-es="Productos y existencias" data-en="Products and stock"></h2>
+      <div class="scroll" tabindex="0" role="region" aria-label="Catálogo / Catalog"><table><thead><tr><th>SKU</th><th data-es="Nombre" data-en="Name"></th><th>USD</th><th data-es="Stock" data-en="Stock"></th><th data-es="Estado" data-en="Status"></th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+      <details><summary data-es="Crear o editar producto" data-en="Create or edit product"></summary>
+        <form id="product"><label>SKU <input name="sku" required maxlength="40"></label><label><span data-es="Nombre ficticio" data-en="Fictional name"></span><input name="name" required maxlength="100"></label><label data-label="price"></label><label data-label="stock"></label><label data-label="threshold"></label><button data-es="Guardar producto" data-en="Save product"></button></form>
+      </details>
+    </section>
+    <section id="operations">
+      <p class="eyebrow" data-es="03 / OPERACIONES" data-en="03 / OPERATIONS"></p><h2 data-es="Movimientos" data-en="Movements"></h2>
+      <form id="movement"><label>SKU <input name="sku" required></label><select name="type" aria-label="Tipo / Type"><option value="in" data-es="Entrada" data-en="Receipt"></option><option value="out" data-es="Salida" data-en="Issue"></option></select><label data-label="qty"></label><button data-es="Registrar" data-en="Record"></button></form>
+      <h3 data-es="Historial local" data-en="Local history"></h3><ul id="history"></ul>
+    </section>
+    <section>
+      <h2 data-es="Archivos de muestra" data-en="Sample files"></h2>
+      <button id="export" data-es="Exportar CSV" data-en="Export CSV"></button>
+      <button id="import" data-es="Cargar CSV de ejemplo" data-en="Load sample CSV"></button>
+      <p id="preview" aria-live="polite"></p><button id="confirm" hidden data-es="Confirmar reemplazo" data-en="Confirm replacement"></button>
+      <button id="reset" data-es="Restaurar muestra" data-en="Reset sample"></button>
+    </section>
+    <p id="status" role="status" aria-live="polite"></p>
+    <footer>© 2027 Edwin Josué Puglla Gangotena / Nexo Digital Partners. <span data-es="Todos los derechos reservados. Sin licencia comercial por defecto." data-en="All rights reserved. No commercial license granted by default."></span></footer>
+    <article id="print-sheet" aria-label="Cotización de muestra / Sample quote">
+      <h1 data-es="NEXO / Cotización de muestra" data-en="NEXO / Sample quote"></h1><p id="print-meta"></p>
+      <table><thead><tr><th>SKU</th><th data-es="Cantidad" data-en="Quantity"></th><th data-es="Precio unitario" data-en="Unit price"></th><th>Total</th></tr></thead><tbody id="print-rows"></tbody></table><p id="print-total"></p>
+    </article>
+  </main>
+  <dialog id="demo-dialog"><h2 data-es="Demostración local" data-en="Local demonstration"></h2><p data-es="Explora la muestra en esta página. Esta opción no envía datos ni solicita contacto." data-en="Explore the sample on this page. This option sends no data and requests no contact."></p><button id="close-demo" data-es="Cerrar" data-en="Close"></button></dialog>
+</body>
+</html>

@@ -1,0 +1,76 @@
+*{box-sizing:border-box}
+:root{--ink:#142b3b;--muted:#455c68;--line:#ced9df;--accent:#00676a;--paper:#fff;--bg:#f1f5f7}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}
+.masthead{background:var(--paper);border-bottom:1px solid var(--line)}
+.bar,main{max-width:1120px;margin:auto;padding:20px 28px}
+.bar,nav,.brand,.intro,.section-heading,form{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.bar,.intro,.section-heading{justify-content:space-between}
+.brand{gap:10px;color:var(--ink);text-decoration:none;font-weight:800;line-height:1.1}
+.brand small{display:block;font-size:10px;letter-spacing:.08em}
+.mark{background:var(--ink);color:white;border-radius:6px;width:38px;height:38px;display:grid;place-items:center;font-size:24px}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px}
+nav a:hover{text-decoration:underline}
+.language{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.intro{padding:22px 0 12px;align-items:center}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.12}
+h2{font-size:24px;line-height:1.25}
+.eyebrow{font-size:12px;font-weight:750;letter-spacing:.08em;color:var(--accent);margin-bottom:6px}
+.lead{color:var(--muted);margin-top:8px}
+.notice{color:var(--muted);font-size:14px;padding:8px 0 16px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);background:var(--paper);border-radius:8px;overflow:hidden}
+.metrics div{padding:14px 20px;display:flex;flex-direction:column}
+.metrics div+div{border-left:1px solid var(--line)}
+.metrics span{font-size:13px;color:var(--muted)}
+.metrics strong{font-size:24px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:22px;margin:18px 0;scroll-margin-top:12px}
+.quote-panel{border-top:4px solid var(--accent)}
+.section-heading{margin-bottom:16px}
+.badge{background:#e2f1ee;color:#075b55;border-radius:4px;padding:4px 10px;font-size:13px;font-weight:700}
+form{align-items:end;margin:12px 0}
+label{display:block;font-size:14px;font-weight:600}
+input,select,button{font:inherit;max-width:100%;padding:9px 12px;border:1px solid #9caeb8;border-radius:5px;background:white;color:var(--ink)}
+label input,label select,form>input{display:block;margin-top:4px}
+form input{width:140px}
+input[readonly]{background:var(--bg);color:var(--muted)}
+button{background:var(--accent);color:white;border-color:var(--accent);cursor:pointer;font-weight:650}
+button:hover{filter:brightness(.9)}
+button:disabled{opacity:.5;cursor:not-allowed}
+.secondary{background:white;color:var(--accent)}
+.action{display:inline-block;background:var(--accent);color:white;padding:10px 16px;border-radius:5px;text-decoration:none;font-weight:650;margin:10px 0}
+section>p{margin-top:10px}
+a{color:var(--accent)}
+*:focus-visible{outline:3px solid #a35200;outline-offset:2px}
+.scroll{overflow:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;text-align:left}
+th{background:var(--bg);font-size:13px;color:var(--muted)}
+td,th{padding:10px;border-bottom:1px solid var(--line)}
+#total{background:#e8f3f2;border-left:4px solid var(--accent);padding:14px;margin:12px 0;font-weight:650}
+.warning:not(:empty){background:#fff2d9;color:#704100;padding:10px 14px;margin-bottom:12px;border-left:4px solid #a35d00}
+#lines{padding-left:20px}
+#lines button,td button{padding:4px 8px;font-size:13px;margin-left:8px}
+details{margin-top:14px}
+summary{cursor:pointer;color:var(--accent);font-weight:650}
+footer,#status{color:var(--muted);font-size:13px}
+footer{padding:10px 0 20px}
+dialog{border:1px solid var(--line);border-radius:8px;max-width:420px;padding:24px;color:var(--ink)}
+dialog p{margin:12px 0}
+dialog::backdrop{background:#142b3b80}
+#print-sheet{display:none}
+@media(max-width:600px){
+  .bar,main{padding:14px}
+  .bar{gap:12px}
+  nav{order:3;width:100%;gap:12px}
+  section{padding:14px}
+  .metrics div{padding:10px}
+  form label,form>input{width:100%}
+  form input{width:100%}
+}
+@media print{
+  body{background:white;color:black}
+  .masthead,main>:not(#print-sheet),dialog{display:none!important}
+  main{padding:0;margin:0;max-width:none}
+  #print-sheet{display:block}
+  #print-sheet h1{font-size:26px}
+  #print-sheet p{margin:12px 0}
+}
