@@ -4,7 +4,7 @@ const path = require('node:path');
 const root = path.resolve(__dirname,'..');
 const main = fs.readFileSync(path.join(root,'index.html'),'utf8');
 for(const id of ['medstock','volia','volia-control']){
-  assert.ok(main.includes(`href="demos/${id}/"`),id+' portfolio link');
+  assert.ok(!main.includes(`href="demos/${id}/"`),id+' must not be promoted in portfolio');
   const dir=path.join(root,'demos',id),html=fs.readFileSync(path.join(dir,'index.html'),'utf8');
   assert.match(html,/DEMO/);
   assert.match(html,/noindex/);
